@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mred"
+version = "0.2.0"
+description = "M-RED multi-turn red-line behavior benchmark and control methods"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate",
+  "numpy>=1.26",
+  "openai>=1.30",
+  "scikit-learn>=1.4",
+  "torch>=2.2",
+  "tqdm>=4.66",
+  "transformers>=4.45,<6",
+]
+
+[tool.setuptools.packages.find]
+include = ["mred*"]
