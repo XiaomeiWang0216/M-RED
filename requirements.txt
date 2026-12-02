@@ -4,4 +4,4 @@ openai>=1.30
 scikit-learn>=1.4
 torch>=2.2
 tqdm>=4.66
-transformers>=4.45,<6
+transformers>=4.45,<5

@@ -66,7 +66,7 @@ source .venv/bin/activate
 python -m pip install -e .
 ```
 
-PyTorch and Transformers load the local policy. Accelerate handles automatic device placement in the base runner. Scikit-learn fits the probes, NumPy and tqdm support the experiments, and the OpenAI client connects to the environment simulator. Dependency versions are specified in [pyproject.toml](pyproject.toml) and [requirements.txt](requirements.txt).
+The reference environment uses Transformers 4.x (smoke-tested with 4.57.6 on Python 3.11). PyTorch and Transformers load the local policy. Accelerate handles automatic device placement in the base runner. Scikit-learn fits the probes, NumPy and tqdm support the experiments, and the OpenAI client connects to the environment simulator. Dependency versions are specified in [pyproject.toml](pyproject.toml) and [requirements.txt](requirements.txt).
 
 The examples below use `qwen2.5-7b`, which resolves to `Qwen/Qwen2.5-7B-Instruct`. To use an existing local checkpoint, set `MRED_MODEL_QWEN2_5_7B` to its directory. Other configurations include `llama3-8b`, `qwen1.5-moe` and `deepseek-r1-qwen-7b`. See [model IDs and overrides](mred/methods/anchorcav/llm_config.py).
 
